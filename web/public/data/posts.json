@@ -1,4 +1,74 @@
 {
+  "2026-12-13": {
+    "keyword_tags": [
+      "男生穿搭",
+      "美式復古",
+      "工裝穿搭",
+      "日系穿搭",
+      "古著穿搭",
+      "menswear",
+      "amekaji",
+      "cityboy",
+      "メンズファッション",
+      "古着コーデ"
+    ],
+    "ai_summary": {
+      "title": "Threads 今日穿搭與古著社群趨勢摘要",
+      "intro": "今天的 Threads 穿搭討論充滿了多元的風格交流，從經典的 City Boy 城市男孩風格、Old Money 質感男裝，到日本與歐美古着（Vintage）愛好者的細節分享。許多網友紛紛尋求日常穿搭靈感與單品推薦，展現出社群對於獨特復古元素與層次感搭配的高度熱情。",
+      "highlights": [
+        {
+          "title": "City Boy 與地鐵氛圍穿搭",
+          "description": "網友分享充滿都會感的 City Boy 穿搭，展現俐落且富有層次的街頭休閒風格，受到許多穿搭愛好者的關注。",
+          "url": "https://www.threads.com/@_bobbywhite__/post/Dgx-2skmxQi"
+        },
+        {
+          "title": "質感老錢風與男裝美學",
+          "description": "透過標籤呈現精緻的 menswear 與 old money style，探討現代男士如何透過經典單品展現成熟品味。",
+          "url": "https://www.threads.com/@dylanruini/post/DgpD9-eCOf8"
+        },
+        {
+          "title": "古着單品的細節與層次搭配",
+          "description": "日本古着愛好者分享對於服裝細緻裝飾的喜愛，並強調透過層次疊穿（重ねる）來展現古着獨特魅力的穿搭哲學。",
+          "url": "https://www.threads.com/@torako_105/post/Dgq2qvBI_6C"
+        }
+      ]
+    },
+    "posts": [
+      {
+        "permalink": "https://www.threads.com/@dylanruini/post/DgpD9-eCOf8",
+        "username": "dylanruini",
+        "post_date": "6天",
+        "content": "👤\n#menswear #outfits #mensfashion #oldmoneystyle #style",
+        "likes": 36,
+        "comments": 2,
+        "reposts": 0,
+        "shares": 0,
+        "keyword": "menswear"
+      },
+      {
+        "permalink": "https://www.threads.com/@_bobbywhite__/post/Dgx-2skmxQi",
+        "username": "_bobbywhite__",
+        "post_date": "2天",
+        "content": "City boy",
+        "likes": 20,
+        "comments": 0,
+        "reposts": 0,
+        "shares": 0,
+        "keyword": "cityboy"
+      },
+      {
+        "permalink": "https://www.threads.com/@torako_105/post/Dgq2qvBI_6C",
+        "username": "torako_105",
+        "post_date": "5天",
+        "content": "こういう細かな装飾に惹かれるんです✨\nそして愛おしく、大事に着たくなる。\nスタイリングはどんな洋服でも好きですが、\n古着にはそんな魅力があります。",
+        "likes": 17,
+        "comments": 0,
+        "reposts": 0,
+        "shares": 0,
+        "keyword": "古着コーデ"
+      }
+    ]
+  },
   "2026-12-12": {
     "keyword_tags": [
       "男生穿搭",
@@ -244,76 +314,6 @@
         "reposts": 0,
         "shares": 0,
         "keyword": "menswear"
-      }
-    ]
-  },
-  "2026-12-08": {
-    "keyword_tags": [
-      "男生穿搭",
-      "美式復古",
-      "工裝穿搭",
-      "日系穿搭",
-      "古著穿搭",
-      "menswear",
-      "amekaji",
-      "cityboy",
-      "メンズファッション",
-      "古着コーデ"
-    ],
-    "ai_summary": {
-      "title": "今日 Threads 穿搭趨勢與社群觀察",
-      "intro": "今天的 Threads 穿搭討論聚焦於日常風格分享、古著混搭技巧以及男士正裝與紳士風格的交流。許多用戶分享了他們的日常穿搭、古著單品挑選心得，以及對特定男裝潮流的看法，展現出多元且具有個人特色的穿搭美學。",
-      "highlights": [
-        {
-          "title": "HARE 男生彩色穿搭分享",
-          "description": "用戶分享了 HARE 品牌的彩色男裝穿搭，探討版型駕馭的心得，並展示了多角度的正面與側面細節。",
-          "url": "https://www.threads.com/@sago__riki__/post/DgplLKrGCQm"
-        },
-        {
-          "title": "紳士風格動態與穿搭",
-          "description": "探討紳士服裝的動態與男士正裝穿搭美學，展現經典且俐落的紳士風範。",
-          "url": "https://www.threads.com/@semajdenzel/post/DglmasYFbNg"
-        },
-        {
-          "title": "一眼就能看出是古著迷的秋冬穿搭",
-          "description": "日系古著穿搭分享，運用充滿古着特色的單品，打造出讓人一眼就能識別的濃厚復古氛圍。",
-          "url": "https://www.threads.com/@__soballe/post/Df6-7M_Erpn"
-        }
-      ]
-    },
-    "posts": [
-      {
-        "permalink": "https://www.threads.com/@sago__riki__/post/DgplLKrGCQm",
-        "username": "sago__riki__",
-        "post_date": "21小時",
-        "content": "HARE男生的彩色穿搭～\n對我來說版型還是有點大\n沒辦法好好撐起來( ；´Д｀)\n最後一套是女生的呦(≧∇≦)\n正面側面都給大家看看～",
-        "likes": 443,
-        "comments": 20,
-        "reposts": 4,
-        "shares": 54,
-        "keyword": "男生穿搭"
-      },
-      {
-        "permalink": "https://www.threads.com/@semajdenzel/post/DglmasYFbNg",
-        "username": "semajdenzel",
-        "post_date": "2天",
-        "content": "a gentleman in motion\n#menswear #mensfashion #mensstyle #dallascreator #visualdiary",
-        "likes": 88,
-        "comments": 1,
-        "reposts": 1,
-        "shares": 0,
-        "keyword": "menswear"
-      },
-      {
-        "permalink": "https://www.threads.com/@__soballe/post/Df6-7M_Erpn",
-        "username": "__soballe",
-        "post_date": "2026-11-19",
-        "content": "\"古着好きだ\"と一目でわかるコーデ🍁☃️",
-        "likes": 748,
-        "comments": 7,
-        "reposts": 10,
-        "shares": 2,
-        "keyword": "古着コーデ"
       }
     ]
   }
