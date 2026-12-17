@@ -1,4 +1,74 @@
 {
+  "2026-12-17": {
+    "keyword_tags": [
+      "男生穿搭",
+      "美式復古",
+      "工裝穿搭",
+      "日系穿搭",
+      "古著穿搭",
+      "menswear",
+      "amekaji",
+      "cityboy",
+      "メンズファッション",
+      "古着コーデ"
+    ],
+    "ai_summary": {
+      "title": "Threads 今日穿搭與復古風格趨勢摘要",
+      "intro": "今天的 Threads 穿搭討論聚焦於季節轉換時的層次搭配與復古元素的混搭。許多用戶分享了如何將親友的長輩衣物或古著單品重新賦予新生命，從昭和復古、千禧年風格到日系古著改造，展現出不拘泥於年齡、強調個人特色與永續環保的穿搭哲學。同時，男裝與中性穿搭的討論也逐漸升溫，特別是將男裝元素融入日常造型的混搭技巧備受關注。",
+      "highlights": [
+        {
+          "title": "昭和復古與舊衣新穿",
+          "description": "網友分享如何將媽媽 15 年前的舊衣重新搭配，融入日本昭和復古風格，探討如何透過現代單品讓老衣服重新煥發生機，展現獨特的懷舊魅力。",
+          "url": "https://www.threads.com/@wjjj0003/post/DgqHKIxkyE5"
+        },
+        {
+          "title": "女裝與男裝的跨界混搭",
+          "description": "日本穿搭討論中，許多女孩分享自己喜歡將寬鬆的男裝穿出獨特的少女感與率性氛圍，呈現出截然不同的街頭休閒風格。",
+          "url": "https://www.threads.com/@398.___/post/DggZXrSn_m3"
+        },
+        {
+          "title": "外套與層次感穿搭的季節魅力",
+          "description": "隨著氣溫下降，外套成為穿搭愛好者們討論的核心單品。無論是簡約俐落還是帶有設計感的古著外套，都能在微涼的天氣中提升整體的時尚完成度。",
+          "url": "https://www.threads.com/@irisray_7/post/Dge_i1_EkzU"
+        }
+      ]
+    },
+    "posts": [
+      {
+        "permalink": "https://www.threads.com/@wjjj0003/post/DgqHKIxkyE5",
+        "username": "wjjj0003",
+        "post_date": "2026-12-7",
+        "content": "请问大家这件衣服可以怎么穿搭呀？\n这是妈妈15年前的衣服了，感觉可以往日本昭和复古的风格上靠，但是又不知道需要怎么搭配才能让衣服重新焕发生机，问问大家有没有好的搭配方法？",
+        "likes": 0,
+        "comments": 0,
+        "reposts": 0,
+        "shares": 0,
+        "keyword": "古著穿搭"
+      },
+      {
+        "permalink": "https://www.threads.com/@398.___/post/DggZXrSn_m3",
+        "username": "398.___",
+        "post_date": "2026-12-3",
+        "content": "メンズの服を女の子っぽく着るのが好き⭐️",
+        "likes": 1228,
+        "comments": 37,
+        "reposts": 5,
+        "shares": 2,
+        "keyword": "メンズファッション"
+      },
+      {
+        "permalink": "https://www.threads.com/@irisray_7/post/Dge_i1_EkzU",
+        "username": "irisray_7",
+        "post_date": "2026-12-3",
+        "content": "皆さんの「これだけは何着あっても欲しい！」と思うファッションアイテムは何ですか？\n私は断然、ジャケット。\nシンプルなものも、遊び心のあるものも大好き。\n本格的に寒くなる前の今だからこそ、たくさん着ておしゃれを楽しみたい。\n大人になっても、好きな服を着るだけで気分が上がる。\nやっぱりファッションって楽しい♡\n#大人ファッション #40代ファッション #古着好き #ジャケットコーデ",
+        "likes": 6,
+        "comments": 0,
+        "reposts": 0,
+        "shares": 0,
+        "keyword": "古着コーデ"
+      }
+    ]
+  },
   "2026-12-16": {
     "keyword_tags": [
       "男生穿搭",
@@ -316,76 +386,6 @@
         "content": "こういう細かな装飾に惹かれるんです✨\nそして愛おしく、大事に着たくなる。\nスタイリングはどんな洋服でも好きですが、\n古着にはそんな魅力があります。",
         "likes": 17,
         "comments": 0,
-        "reposts": 0,
-        "shares": 0,
-        "keyword": "古着コーデ"
-      }
-    ]
-  },
-  "2026-12-12": {
-    "keyword_tags": [
-      "男生穿搭",
-      "美式復古",
-      "工裝穿搭",
-      "日系穿搭",
-      "古著穿搭",
-      "menswear",
-      "amekaji",
-      "cityboy",
-      "メンズファッション",
-      "古着コーデ"
-    ],
-    "ai_summary": {
-      "title": "Threads 今日穿搭與古著風格趨勢觀察",
-      "intro": "今日 Threads 上的穿搭討論聚焦於日系層次感與古著服飾的細節魅力。許多網友與愛好者開始反思『日系穿搭不只是寬鬆就好』，更看重復古配色與小細節；同時，古著穿搭（古着コーデ）的討論也圍繞在衣物的獨特性、細節裝飾與選衣標準上，展現出社群對於質感與個人風格的深度追求。",
-      "highlights": [
-        {
-          "title": "探討日系穿搭的核心精髓",
-          "description": "網友分享並點出日系穿搭不只是盲目追求寬鬆，最迷人的其實是層次感、復古配色以及不起眼的小細節，引發社群對於日系造型的深度共鳴。",
-          "url": "https://www.threads.com/@n.__27any/post/Dgzr3kDE2RP"
-        },
-        {
-          "title": "古著服飾的細節與多元魅力",
-          "description": "分享者提到古著衣物上細膩的裝飾與獨特屬性，讓人忍不住想細細品味並好好珍藏，展現出古著單品無可取代的迷人之處。",
-          "url": "https://www.threads.com/@ccling07/post/DgfkC_yGJva"
-        },
-        {
-          "title": "古著愛好者的選衣哲學",
-          "description": "探討在挑選古著時最關注的細節，究竟是看標籤、布料還是整體剪裁，吸引許多同好交流各自的挑衣標準與古著穿搭心得。",
-          "url": "https://www.threads.com/@next51_mikunigaoka/post/DgpReqrkt0J"
-        }
-      ]
-    },
-    "posts": [
-      {
-        "permalink": "https://www.threads.com/@n.__27any/post/Dgzr3kDE2RP",
-        "username": "n.__27any",
-        "post_date": "1天",
-        "content": "日系女生都是怎麼穿搭的🥹需要學習",
-        "likes": 627,
-        "comments": 54,
-        "reposts": 14,
-        "shares": 18,
-        "keyword": "日系穿搭"
-      },
-      {
-        "permalink": "https://www.threads.com/@ccling07/post/DgfkC_yGJva",
-        "username": "ccling07",
-        "post_date": "2026-12-3",
-        "content": "好奇这件衣服的属性 怎么可以如此多元\n潮流 复古 日系 老年人针织……",
-        "likes": 64,
-        "comments": 14,
-        "reposts": 0,
-        "shares": 0,
-        "keyword": "古著穿搭"
-      },
-      {
-        "permalink": "https://www.threads.com/@next51_mikunigaoka/post/DgpReqrkt0J",
-        "username": "next51_mikunigaoka",
-        "post_date": "5天",
-        "content": "古着を選ぶとき、最初にどこを見ますか？\nタグ？生地？シルエット？\nみなさんの見方、ぜひ教えてください。",
-        "likes": 22,
-        "comments": 21,
         "reposts": 0,
         "shares": 0,
         "keyword": "古着コーデ"
