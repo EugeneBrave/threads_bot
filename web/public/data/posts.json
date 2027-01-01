@@ -1,4 +1,266 @@
 {
+  "2027-01-01": {
+    "keyword_tags": [
+      "男生穿搭",
+      "美式復古",
+      "工裝穿搭",
+      "日系穿搭",
+      "古著穿搭",
+      "menswear",
+      "amekaji",
+      "cityboy",
+      "メンズファッション",
+      "古着コーデ"
+    ],
+    "ai_summary": {
+      "title": "Threads 今日穿搭趨勢：古著混搭狂熱與復古風格的深度對話",
+      "intro": "今天的 Threads 穿搭社群充滿了對復古與古著（Vintage）的熱情探討。除了實用的秋冬穿搭靈感外，社群上更深入討論了古著愛好者的不同流派、千元內平價挖寶的樂趣，以及日韓穿搭風格之間的微妙互相追求。同時，紳士風格（Menswear）與美式復古的氛圍感營造也是本日的熱門話題。",
+      "highlights": [
+        {
+          "title": "古著圈的四大流派解析",
+          "description": "網友精闢分析了身邊愛好古著的四種不同類型朋友，從平價Remake與花襯衫、90年代老卡哈（Carhartt）色落控、追求50年代前的正統派收藏家，到鍾情千禧年先鋒設計師Archive的玩家，引發熱烈共鳴。",
+          "url": "https://www.threads.com/@cc9sun/post/DhBBz9xmr5x"
+        },
+        {
+          "title": "古著愛好者大串聯，曬出你的日常穿搭",
+          "description": "社群上發起古著穿搭見面會與曬圖串聯，號召20至40代的古著同好分享現行品與古著的混搭，強調不限年代與價格，純粹享受尋找獨特單品的樂趣。",
+          "url": "https://www.threads.com/@khar0808/post/Dg9oPBmE0I8"
+        },
+        {
+          "title": "老派浪漫的紳士風格演繹",
+          "description": "精緻的紳士正裝與美式老錢風（Old Money Style）穿搭展示，呈現出冬季男裝的層次感與成熟俐落的大人魅力。",
+          "url": "https://www.threads.com/@dylanruini/post/DgpD9-eCOf8"
+        },
+        {
+          "title": "昭和復古與休閒日常的結合",
+          "description": "分享充滿昭和復古氛圍的日常穿搭，以寬鬆舒適的紅色系大學T搭配便於活動的褲裝，展現兼具保暖與個人特色的復古日常。",
+          "url": "https://www.threads.com/@shihochan_chi/post/DhOeFNwD6PE"
+        }
+      ]
+    },
+    "posts": [
+      {
+        "permalink": "https://www.threads.com/@xr.0021/post/Dgz7m-9E_Uk",
+        "username": "xr.0021",
+        "post_date": "2026-12-11",
+        "content": "這種有點傳統復古的風格就很適合KNP啊！！！",
+        "likes": 137,
+        "comments": 9,
+        "reposts": 4,
+        "shares": 0,
+        "keyword": "美式復古"
+      },
+      {
+        "permalink": "https://www.threads.com/@ergo27583/post/DgshT_NmsA3",
+        "username": "ergo27583",
+        "post_date": "2026-12-8",
+        "content": "都這麼美式復古了dne不來美國巡一場說不過去吧🥹🥹🥹",
+        "likes": 37,
+        "comments": 3,
+        "reposts": 3,
+        "shares": 0,
+        "keyword": "美式復古"
+      },
+      {
+        "permalink": "https://www.threads.com/@shadowgarage265/post/DhPcBAGnJR0",
+        "username": "shadowgarage265",
+        "post_date": "2026-12-21",
+        "content": "哪一個牌子的毛衣？？\n怎麼搭配學生制服這麼搭\n上課穿超搭",
+        "likes": 10,
+        "comments": 9,
+        "reposts": 0,
+        "shares": 0,
+        "keyword": "工裝穿搭"
+      },
+      {
+        "permalink": "https://www.threads.com/@tina910830/post/DgeE3qqkgg1",
+        "username": "tina910830",
+        "post_date": "2026-12-3",
+        "content": "有沒有漂亮的日系女生可以分享穿搭🥹\n好想學會疊穿！\n推しが可愛すぎる\n· Aino uta",
+        "likes": 7,
+        "comments": 0,
+        "reposts": 0,
+        "shares": 0,
+        "keyword": "日系穿搭"
+      },
+      {
+        "permalink": "https://www.threads.com/@iutowisadream/post/Dgv8cmLEYXA",
+        "username": "iutowisadream",
+        "post_date": "2026-12-9",
+        "content": "其实日系服装流行趋势是他们眼里的韩系 而韩国人正在追求他们眼中的日系",
+        "likes": 5,
+        "comments": 3,
+        "reposts": 0,
+        "shares": 0,
+        "keyword": "日系穿搭"
+      },
+      {
+        "permalink": "https://www.threads.com/@cc9sun/post/DhBBz9xmr5x",
+        "username": "cc9sun",
+        "post_date": "2026-12-16",
+        "content": "A：我超愛古著！\nB：我也是~\nC：好欸改天一起逛街！\nD：沒問題！ 中山站有幾家我很推的\n但事實上這四個人根本無法一起逛古著店...\nA --- 喜歡平價古著跟Remake，衣櫃裡好幾件繽紛的花襯衫跟拼接丹寧褲，最近還想找嬉皮風格的喇叭褲。 前陣子在市集逛到破萬的軍裝外套一整個大震驚。\nB --- 沉迷Vintage Carhartt，收了一堆90年代到2000年各種色號的老卡哈外套跟雙膝褲。最愛明顯的色落跟使用痕跡，成天喊著什麼「HTG獵人綠」「水波紋」「Insane Faded...」\nC --- True Vintage 正統派收藏家，只收1950 年代以前的原版古著，各種經典單品型號信手拈來。至少每季飛一次日本，各大名店如數家珍，VCM, Inspiration等古著市集幾乎不缺席\nD --- 常駐在Vinted上蹲守90年代到千禧年初設計師Archive，對Raf Simons,Issey Miyake,Maison Margiela秀款等如數家珍,鍾情於先鋒剪裁與時代美學。但上次淘Number (N)ine骷髏衛衣翻車...",
+        "likes": 212,
+        "comments": 7,
+        "reposts": 18,
+        "shares": 43,
+        "keyword": "古著穿搭"
+      },
+      {
+        "permalink": "https://www.threads.com/@reneetsao/post/DhR0H8ggHkq",
+        "username": "reneetsao",
+        "post_date": "2026-12-22",
+        "content": "#Renee獨尚風格\n#新中式穿搭\n#國風之美\n#手繪服飾\n#南門市場",
+        "likes": 0,
+        "comments": 0,
+        "reposts": 0,
+        "shares": 0,
+        "keyword": "古著穿搭"
+      },
+      {
+        "permalink": "https://www.threads.com/@u7_214/post/DhftCvDHUV3",
+        "username": "u7_214",
+        "post_date": "3天",
+        "content": "古著店找馬翁要穿的衣服\n什麼叫做外套跟褲子加起來只要1050円😭😍❓",
+        "likes": 26,
+        "comments": 3,
+        "reposts": 0,
+        "shares": 0,
+        "keyword": "古著穿搭"
+      },
+      {
+        "permalink": "https://www.threads.com/@dylanruini/post/DgpD9-eCOf8",
+        "username": "dylanruini",
+        "post_date": "2026-12-7",
+        "content": "👤\n#menswear #outfits #mensfashion #oldmoneystyle #style",
+        "likes": 38,
+        "comments": 2,
+        "reposts": 0,
+        "shares": 0,
+        "keyword": "menswear"
+      },
+      {
+        "permalink": "https://www.threads.com/@dylanruini/post/Dg-k8aMiFsu",
+        "username": "dylanruini",
+        "post_date": "2026-12-15",
+        "content": "🎩\n#menswear #mensfashion #outfitoftheday #outfitinspo",
+        "likes": 22,
+        "comments": 0,
+        "reposts": 0,
+        "shares": 0,
+        "keyword": "menswear"
+      },
+      {
+        "permalink": "https://www.threads.com/@iamshayt/post/Dhg1RCXj4T-",
+        "username": "iamshayt",
+        "post_date": "3天",
+        "content": "38 years young and finally living the dream I chased for so long 🙌🏾\n#mensfashion #menswear #menswearshop",
+        "likes": 200,
+        "comments": 7,
+        "reposts": 3,
+        "shares": 3,
+        "keyword": "menswear"
+      },
+      {
+        "permalink": "https://www.threads.com/@officialzachariah_/post/DhFwnsdDVnK",
+        "username": "officialzachariah_",
+        "post_date": "2026-12-18",
+        "content": "City boy",
+        "likes": 32,
+        "comments": 3,
+        "reposts": 0,
+        "shares": 0,
+        "keyword": "cityboy"
+      },
+      {
+        "permalink": "https://www.threads.com/@huahua_po71/post/DhUAq3lE83R",
+        "username": "huahua_po71",
+        "post_date": "2026-12-23",
+        "content": "老いたこの年でメンズファッションに興味がないのに\nsnsでアップされていた写真が欲しくなり買ってしまいました📘\nスーツよりカジュアルの方が好みです🥝\n\"成\" \"风\" \"破\" \"浪\"\nまさに彼の人生そのもの❣️",
+        "likes": 20,
+        "comments": 2,
+        "reposts": 0,
+        "shares": 0,
+        "keyword": "メンズファッション"
+      },
+      {
+        "permalink": "https://www.threads.com/@24black.mint.32/post/Dhg1C_GASbg",
+        "username": "24black.mint.32",
+        "post_date": "3天",
+        "content": "#古着好き #古着男子 #オシャレ男子 #メンズコーデ #レザーライダース",
+        "likes": 5,
+        "comments": 0,
+        "reposts": 0,
+        "shares": 0,
+        "keyword": "メンズファッション"
+      },
+      {
+        "permalink": "https://www.threads.com/@a_r_i_r_i_/post/DhatpEFoUOR",
+        "username": "a_r_i_r_i_",
+        "post_date": "5天",
+        "content": "ロリィタファッション着たメンズの方って居られますか？\nゴシック、クラシカル、ジャパン等ジャンルは問いませんのでもし良かったらお写真拝見したいです！",
+        "likes": 71,
+        "comments": 26,
+        "reposts": 1,
+        "shares": 0,
+        "keyword": "メンズファッション"
+      },
+      {
+        "permalink": "https://www.threads.com/@khar0808/post/Dg9oPBmE0I8",
+        "username": "khar0808",
+        "post_date": "2026-12-15",
+        "content": "【古着好きの皆さん、コーデ見せ合いませんか？】\n20〜40代くらいの古着好きの皆さん！\nみんなの普段の着こなしを見てみたい🕺🏻\n・古着は1点だけでもOK！\n・現行品とのミックスも大歓迎！\n・ヴィンテージ、レギュラー問いません！\n年代もブランドも価格も関係なし。\n純粋にファッションを楽しむ場にしたいです。\nお気に入りの古着を使ったコーデ、ぜひリプ欄に載せてください📸\n見るだけの参加も大歓迎です！🙌",
+        "likes": 238,
+        "comments": 171,
+        "reposts": 3,
+        "shares": 0,
+        "keyword": "古着コーデ"
+      },
+      {
+        "permalink": "https://www.threads.com/@khar0808/post/DhKgZvCk9e3",
+        "username": "khar0808",
+        "post_date": "2026-12-20",
+        "content": "【古着好きの皆さん、コーデ見せ合いませんか？】\n第2弾やります！\n20〜40代くらいの古着好きの皆さん！\nみんなの普段の着こなしを見てみたい🕺🏻\n・古着は1点だけでもOK！\n・現行品とのミックスも大歓迎！\n・ヴィンテージ、レギュラー問いません！\n年代もブランドも価格も関係なし。\n純粋にファッションを楽しむ場にしたいです。\nお気に入りの古着を使ったコーデ、ぜひリプ欄に載せてください📸\n見るだけの参加も大歓迎です！🙌",
+        "likes": 87,
+        "comments": 107,
+        "reposts": 0,
+        "shares": 0,
+        "keyword": "古着コーデ"
+      },
+      {
+        "permalink": "https://www.threads.com/@zhongyouzi3/post/DhPymxgGHj7",
+        "username": "zhongyouzi3",
+        "post_date": "2026-12-22",
+        "content": "４０でちょっとだけ古着、ちょっとだけヴィンテージやアンティークに興味がわいています\nただ、高いものは買えません🥹入門編みたいな商品ありますか",
+        "likes": 6,
+        "comments": 0,
+        "reposts": 0,
+        "shares": 0,
+        "keyword": "古着コーデ"
+      },
+      {
+        "permalink": "https://www.threads.com/@torako_105/post/Dgq2qvBI_6C",
+        "username": "torako_105",
+        "post_date": "2026-12-7",
+        "content": "こういう細かな装飾に惹かれるんです✨\nそして愛おしく、大事に着たくなる。\nスタイリングはどんな洋服でも好きですが、\n古着にはそんな魅力があります。",
+        "likes": 19,
+        "comments": 0,
+        "reposts": 0,
+        "shares": 0,
+        "keyword": "古着コーデ"
+      },
+      {
+        "permalink": "https://www.threads.com/@shihochan_chi/post/DhOeFNwD6PE",
+        "username": "shihochan_chi",
+        "post_date": "2026-12-21",
+        "content": "600着ある古着の中から本日のコーデ\n今日は昭和レトロ。\n本当はズボンにレースをつけたかったけど無く…笑\nでもこの赤紫のスエットが気に入ってます。\nLサイズでゆるっと着るのが好き♡\n本当はスカートにしたかったけど、自転車で動き回るから\nズボンにしましたぁ。\nもう寒いよねぇ🥶\n早く冬が終わってくれ😭\n#古着 #古着コーディネート #ママ #昭和レトロ\nAI 內容",
+        "likes": 2,
+        "comments": 0,
+        "reposts": 0,
+        "shares": 0,
+        "keyword": "古着コーデ"
+      }
+    ]
+  },
   "2026-12-31": {
     "keyword_tags": [
       "男生穿搭",
@@ -826,257 +1088,6 @@
         "post_date": "2026-12-7",
         "content": "今日のフミックファッション\nお洒落に年齢制限なし！\n遊び心満載のパッチワークパンツ！\nグレーのベストに白シャツ。\n足元は黒のブーツで引き締めて。\n普通じゃつまらない。\nいくつになっても、自分らしく楽しみたい。\n古希イケ爺、\n今日もファッションで人生を遊ぶ！😎\nお洒落は若さじゃない。\n楽しむ気持ちだ！\n#フミックファッション\n#古希から喜寿へ\n#イケ爺\n#大人のお洒落\n#お洒落に年齢制限なし",
         "likes": 5,
-        "comments": 0,
-        "reposts": 0,
-        "shares": 0,
-        "keyword": "古着コーデ"
-      }
-    ]
-  },
-  "2026-12-27": {
-    "keyword_tags": [
-      "男生穿搭",
-      "美式復古",
-      "工裝穿搭",
-      "日系穿搭",
-      "古著穿搭",
-      "menswear",
-      "amekaji",
-      "cityboy",
-      "メンズファッション",
-      "古着コーデ"
-    ],
-    "ai_summary": {
-      "title": "Threads 今日穿搭流行趨勢：冬日復古層次與質感男裝探索",
-      "intro": "今天的 Threads 穿搭討論聚焦在冬季的保暖與風格塑造上，特別是男裝搭配中的色系選擇與韓系版型受到熱烈討論。同時，復古與古着風格（如昭和復古、美式針織、古着夾克等）在社群上持續發燒，許多穿搭愛好者分享了如何運用老品與現代單品混搭出獨特韻味，展現不撞衫的高級感。",
-      "highlights": [
-        {
-          "title": "冬日男裝色系與版型探討",
-          "description": "網友分享觀察到男生冬季穿搭常偏向深色系，建議年輕男孩可以嘗試加入亮色單品來增添層次，同時注重版型與材質帶來的質感差異。",
-          "url": "https://www.threads.com/@zhoucenan3/post/DhKdgH8lOLH"
-        },
-        {
-          "title": "復古昭和風與媽媽的衣櫥寶藏",
-          "description": "有網友翻出媽媽 15 年前的舊衣，尋求如何透過日系昭和復古風格來重新搭配，讓舊衣重獲新生，引發社群對古著混搭的熱烈交流。",
-          "url": "https://www.threads.com/@wjjj0003/post/DgqHKIxkyE5"
-        },
-        {
-          "title": "質感古着夾克與大人系穿搭",
-          "description": "日本穿搭愛好者分享對古著夾克的熱愛，認為現行服飾難以取代其獨特的剪裁與歷史感，展現大人系的成熟品味。",
-          "url": "https://www.threads.com/@irisray_7/post/Dge_i1_EkzU"
-        },
-        {
-          "title": "Cozy Vintage 針織與美式復古氛圍",
-          "description": "融合舒適與復古元素的針織單品成為秋末冬初的熱門選擇，展現出 effortless 的慵懶高級感。",
-          "url": "https://www.threads.com/@hong_lucky_/post/Dgr4ZsGkWsd"
-        }
-      ]
-    },
-    "posts": [
-      {
-        "permalink": "https://www.threads.com/@zhoucenan3/post/DhKdgH8lOLH",
-        "username": "zhoucenan3",
-        "post_date": "6天",
-        "content": "观察了一下男生冬天的穿搭怎么全是黑色，深色系的衣服，年轻的男孩也可以穿点亮色的衣服 ，深色会把人显得比较成熟一点",
-        "likes": 1,
-        "comments": 1,
-        "reposts": 0,
-        "shares": 0,
-        "keyword": "男生穿搭"
-      },
-      {
-        "permalink": "https://www.threads.com/@xxkito/post/DhD8v5ZE4yB",
-        "username": "xxkito",
-        "post_date": "2026-12-17",
-        "content": "日系多層次穿搭\n🌼🌼一眼就看中那花朵背心\n喔喔喔喔～你說的花朵🌺",
-        "likes": 3,
-        "comments": 1,
-        "reposts": 4,
-        "shares": 0,
-        "keyword": "日系穿搭"
-      },
-      {
-        "permalink": "https://www.threads.com/@slyivia_26/post/DhDjq2AneDF",
-        "username": "slyivia_26",
-        "post_date": "2026-12-17",
-        "content": "人家又在考古二四年，这时候的妆造真的好清爽呀而且衣服也特别好看呀，最近打歌妆造全是皮衣",
-        "likes": 3732,
-        "comments": 25,
-        "reposts": 92,
-        "shares": 22,
-        "keyword": "古著穿搭"
-      },
-      {
-        "permalink": "https://www.threads.com/@wjjj0003/post/DgqHKIxkyE5",
-        "username": "wjjj0003",
-        "post_date": "2026-12-7",
-        "content": "请问大家这件衣服可以怎么穿搭呀？\n这是妈妈15年前的衣服了，感觉可以往日本昭和复古的风格上靠，但是又不知道需要怎么搭配才能让衣服重新焕发生机，问问大家有没有好的搭配方法？",
-        "likes": 0,
-        "comments": 0,
-        "reposts": 0,
-        "shares": 0,
-        "keyword": "古著穿搭"
-      },
-      {
-        "permalink": "https://www.threads.com/@yah91310/post/DhI1VHFmPZb",
-        "username": "yah91310",
-        "post_date": "2026-12-19",
-        "content": "指令：「如果穿越到民國時期我會是什麼樣子？」\nGPT: 我覺得妳很適合穿越到 1930 年代的上海，成為一位帶著書卷氣、家境優渥，又有點俏皮的留洋千金。\n妳的五官柔和，臉型小巧，眼睛又帶著一點靈動感。我會幫妳搭配珍珠白刺繡旗袍、復古微捲短髮、珍珠耳環，保留妳原本的五官比例和自然神情。\n背景選在老上海的洋樓，搭配暖色光影與復古底片質感，像是一張被珍藏了近百年的名媛肖像。❤\n可惡 我應該生在那年代的🌝",
-        "likes": 373,
-        "comments": 212,
-        "reposts": 17,
-        "shares": 262,
-        "keyword": "古著穿搭"
-      },
-      {
-        "permalink": "https://www.threads.com/@thejaymonet/post/Dgbaq5gETXb",
-        "username": "thejaymonet",
-        "post_date": "2026-12-1",
-        "content": "Men in Zara clothes >>",
-        "likes": 14,
-        "comments": 2,
-        "reposts": 0,
-        "shares": 0,
-        "keyword": "menswear"
-      },
-      {
-        "permalink": "https://www.threads.com/@lil.jadeeyyyy/post/DgyWqfmEhFV",
-        "username": "lil.jadeeyyyy",
-        "post_date": "2026-12-10",
-        "content": "hello! can someone suggest a clothing shop for mens tshirt na affordablde but high quality 🫶🏻",
-        "likes": 4,
-        "comments": 9,
-        "reposts": 2,
-        "shares": 0,
-        "keyword": "menswear"
-      },
-      {
-        "permalink": "https://www.threads.com/@hong_lucky_/post/Dgr4ZsGkWsd",
-        "username": "hong_lucky_",
-        "post_date": "2026-12-8",
-        "content": "Cozy, Vintage🧶\n#mensfashion #menswear",
-        "likes": 19,
-        "comments": 0,
-        "reposts": 0,
-        "shares": 0,
-        "keyword": "menswear"
-      },
-      {
-        "permalink": "https://www.threads.com/@alixthegreat/post/Dgc308ojtg9",
-        "username": "alixthegreat",
-        "post_date": "2026-12-2",
-        "content": "The Gentleman! The #ootd that turned heads at work. #BigMenFashion #fashioninfluencer #classicman #fallfit",
-        "likes": 1,
-        "comments": 0,
-        "reposts": 0,
-        "shares": 0,
-        "keyword": "menswear"
-      },
-      {
-        "permalink": "https://www.threads.com/@iuuyen2706/post/DgojVozDTzt",
-        "username": "iuuyen2706",
-        "post_date": "2026-12-6",
-        "content": "#boy",
-        "likes": 38,
-        "comments": 1,
-        "reposts": 0,
-        "shares": 0,
-        "keyword": "cityboy"
-      },
-      {
-        "permalink": "https://www.threads.com/@morrisrinon/post/DhE228OCEYZ",
-        "username": "morrisrinon",
-        "post_date": "2026-12-17",
-        "content": "CITYBOYS🔥",
-        "likes": 14,
-        "comments": 1,
-        "reposts": 0,
-        "shares": 0,
-        "keyword": "cityboy"
-      },
-      {
-        "permalink": "https://www.threads.com/@kijun.saqurai/post/DgpTHPekmd-",
-        "username": "kijun.saqurai",
-        "post_date": "2026-12-7",
-        "content": "メンズ服（自分用）\nってだけだと作った服だってわかりづらいか\nパターンから縫製まで1人ぼっちで作ってますよ",
-        "likes": 4,
-        "comments": 0,
-        "reposts": 0,
-        "shares": 0,
-        "keyword": "メンズファッション"
-      },
-      {
-        "permalink": "https://www.threads.com/@abcwakani78/post/Dge_WSCI-Q5",
-        "username": "abcwakani78",
-        "post_date": "2026-12-3",
-        "content": "ハイトーンすると絶対メンズファッションしたくなる",
-        "likes": 34,
-        "comments": 0,
-        "reposts": 0,
-        "shares": 0,
-        "keyword": "メンズファッション"
-      },
-      {
-        "permalink": "https://www.threads.com/@ikenotsuneo7/post/DhMuyFsmOFJ",
-        "username": "ikenotsuneo7",
-        "post_date": "6天",
-        "content": "震える🥶寒さから\nアナタ☀️恋しい陽が差すと、足元も軽やかに😆\n#メンズウェア #メンズファッション\n#menswear #mensfashion #menstyle",
-        "likes": 30,
-        "comments": 0,
-        "reposts": 0,
-        "shares": 0,
-        "keyword": "メンズファッション"
-      },
-      {
-        "permalink": "https://www.threads.com/@sinsin__0708/post/DhNPtZPEp0m",
-        "username": "sinsin__0708",
-        "post_date": "5天",
-        "content": "これこそ古着コーデや！\nっていうような皆さんのコーデを見たいです！\n参考にさせて頂きます🙏",
-        "likes": 31,
-        "comments": 22,
-        "reposts": 0,
-        "shares": 0,
-        "keyword": "古着コーデ"
-      },
-      {
-        "permalink": "https://www.threads.com/@irisray_7/post/Dge_i1_EkzU",
-        "username": "irisray_7",
-        "post_date": "2026-12-3",
-        "content": "皆さんの「これだけは何着あっても欲しい！」と思うファッションアイテムは何ですか？\n私は断然、ジャケット。\nシンプルなものも、遊び心のあるものも大好き。\n本格的に寒くなる前の今だからこそ、たくさん着ておしゃれを楽しみたい。\n大人になっても、好きな服を着るだけで気分が上がる。\nやっぱりファッションって楽しい♡\n#大人ファッション #40代ファッション #古着好き #ジャケットコーデ",
-        "likes": 6,
-        "comments": 0,
-        "reposts": 0,
-        "shares": 0,
-        "keyword": "古着コーデ"
-      },
-      {
-        "permalink": "https://www.threads.com/@cibineco0510/post/DgwwWZbEvLO",
-        "username": "cibineco0510",
-        "post_date": "2026-12-10",
-        "content": "古着をオシャレに着こなす女性と繋がりたい…\n大人っぽく品のあるかんじ、大人の遊び心を入れた着こなしができる方いませんか。。\nそんな女性と繋がりたいです…",
-        "likes": 27,
-        "comments": 0,
-        "reposts": 0,
-        "shares": 0,
-        "keyword": "古着コーデ"
-      },
-      {
-        "permalink": "https://www.threads.com/@asis.vintage/post/Dg7hs9iH4uV",
-        "username": "asis.vintage",
-        "post_date": "2026-12-14",
-        "content": "古着の好きなとこ。\n現行にはない、\nシルエットやボタン、生地。\nそして、\nどんな時に着ていたのかなど\n前に使ってた人を想像しながら着ることができる。\nそんなとこが魅力的です。",
-        "likes": 9,
-        "comments": 1,
-        "reposts": 2,
-        "shares": 0,
-        "keyword": "古着コーデ"
-      },
-      {
-        "permalink": "https://www.threads.com/@chiharu_tsutsuba/post/DhLK7SnCHSF",
-        "username": "chiharu_tsutsuba",
-        "post_date": "6天",
-        "content": "髪の毛伸びすぎて\n毎日帽子かぶって誤魔化す\nそれを言い訳に帽子を集めてしまうのです\n#古着コーデ #古着mix #古着女子",
-        "likes": 10,
         "comments": 0,
         "reposts": 0,
         "shares": 0,
